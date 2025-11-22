@@ -1,0 +1,731 @@
+[
+  {
+    "word": "a, an",
+    "part_of_speech": "indefinite article",
+    "ipa": "ə, æn",
+    "meaning_bangla": "একটি, একখানা",
+    "example_english": "I need a new book.",
+    "example_bangla": "আমার একটি নতুন বই দরকার।",
+    "audio_link": "placeholder_link_a.mp3"
+  },
+  {
+    "word": "abandon",
+    "part_of_speech": "v.",
+    "ipa": "əˈbændən",
+    "meaning_bangla": "ত্যাগ করা, ছেড়ে দেওয়া",
+    "example_english": "He had to abandon his car.",
+    "example_bangla": "তাকে তার গাড়ি ছেড়ে দিতে হয়েছিল।",
+    "audio_link": "placeholder_link_abandon.mp3"
+  },
+  {
+    "word": "ability",
+    "part_of_speech": "n.",
+    "ipa": "əˈbɪlɪti",
+    "meaning_bangla": "সামর্থ্য, ক্ষমতা",
+    "example_english": "He has the ability to solve problems.",
+    "example_bangla": "সমস্যা সমাধানের ক্ষমতা তার আছে।",
+    "audio_link": "placeholder_link_ability.mp3"
+  },
+  {
+    "word": "able",
+    "part_of_speech": "adj.",
+    "ipa": "ˈeɪb(ə)l",
+    "meaning_bangla": "সক্ষম, সমর্থ",
+    "example_english": "Are you able to help me?",
+    "example_bangla": "আপনি কি আমাকে সাহায্য করতে সক্ষম?",
+    "audio_link": "placeholder_link_able.mp3"
+  },
+  {
+    "word": "about",
+    "part_of_speech": "adv., prep.",
+    "ipa": "əˈbaʊt",
+    "meaning_bangla": "সম্পর্কে, প্রায়",
+    "example_english": "What are you talking about?",
+    "example_bangla": "আপনি কি সম্পর্কে কথা বলছেন?",
+    "audio_link": "placeholder_link_about.mp3"
+  },
+  {
+    "word": "above",
+    "part_of_speech": "adv., prep.",
+    "ipa": "əˈbʌv",
+    "meaning_bangla": "উপরে, ঊর্ধ্বে",
+    "example_english": "The sun is above the clouds.",
+    "example_bangla": "সূর্য মেঘের উপরে।",
+    "audio_link": "placeholder_link_above.mp3"
+  },
+  {
+    "word": "abroad",
+    "part_of_speech": "adv.",
+    "ipa": "əˈbrɔːd",
+    "meaning_bangla": "বিদেশে",
+    "example_english": "She is travelling abroad.",
+    "example_bangla": "সে বিদেশে ভ্রমণ করছে।",
+    "audio_link": "placeholder_link_abroad.mp3"
+  },
+  {
+    "word": "absence",
+    "part_of_speech": "n.",
+    "ipa": "ˈæbsəns",
+    "meaning_bangla": "অনুপস্থিতি",
+    "example_english": "His absence was noted.",
+    "example_bangla": "তার অনুপস্থিতি নথিবদ্ধ করা হয়েছিল।",
+    "audio_link": "placeholder_link_absence.mp3"
+  },
+  {
+    "word": "absolute",
+    "part_of_speech": "adj.",
+    "ipa": "ˈæbsəluːt",
+    "meaning_bangla": "পরম, সম্পূর্ণ",
+    "example_english": "It was an absolute disaster.",
+    "example_bangla": "এটি একটি সম্পূর্ণ বিপর্যয় ছিল।",
+    "audio_link": "placeholder_link_absolute.mp3"
+  },
+  {
+    "word": "absolutely",
+    "part_of_speech": "adv.",
+    "ipa": "ˈæbsəluːtli",
+    "meaning_bangla": "একেবারে, নিশ্চিতভাবে",
+    "example_english": "You are absolutely right.",
+    "example_bangla": "আপনি নিশ্চিতভাবে সঠিক।",
+    "audio_link": "placeholder_link_absolutely.mp3"
+  },
+  {
+    "word": "absorb",
+    "part_of_speech": "v.",
+    "ipa": "əbˈzɔːrb",
+    "meaning_bangla": "শোষণ করা, মনোযোগ দেওয়া",
+    "example_english": "The sponge will absorb the water.",
+    "example_bangla": "স্পঞ্জটি জল শোষণ করবে।",
+    "audio_link": "placeholder_link_absorb.mp3"
+  },
+  {
+    "word": "abuse",
+    "part_of_speech": "n., v.",
+    "ipa": "əˈbjuːs",
+    "meaning_bangla": "অপব্যবহার, দুর্ব্যবহার করা",
+    "example_english": "Drug abuse is a major problem.",
+    "example_bangla": "মাদক অপব্যবহার একটি প্রধান সমস্যা।",
+    "audio_link": "placeholder_link_abuse.mp3"
+  },
+  {
+    "word": "academic",
+    "part_of_speech": "adj.",
+    "ipa": "ˌækəˈdemɪk",
+    "meaning_bangla": "শিক্ষাগত, শিক্ষাসংক্রান্ত",
+    "example_english": "He has a strong academic background.",
+    "example_bangla": "তার একটি শক্তিশালী শিক্ষাগত পটভূমি আছে।",
+    "audio_link": "placeholder_link_academic.mp3"
+  },
+  {
+    "word": "accept",
+    "part_of_speech": "v.",
+    "ipa": "əkˈsept",
+    "meaning_bangla": "গ্রহণ করা, মেনে নেওয়া",
+    "example_english": "Please accept my apology.",
+    "example_bangla": "দয়া করে আমার ক্ষমা গ্রহণ করুন।",
+    "audio_link": "placeholder_link_accept.mp3"
+  },
+  {
+    "word": "access",
+    "part_of_speech": "n., v.",
+    "ipa": "ˈækses",
+    "meaning_bangla": "প্রবেশ, ব্যবহার করার অনুমতি",
+    "example_english": "Do you have access to the internet?",
+    "example_bangla": "আপনার কি ইন্টারনেট ব্যবহারের অনুমতি আছে?",
+    "audio_link": "placeholder_link_access.mp3"
+  },
+  {
+    "word": "accident",
+    "part_of_speech": "n.",
+    "ipa": "ˈæksɪdənt",
+    "meaning_bangla": "দুর্ঘটনা",
+    "example_english": "He had a car accident.",
+    "example_bangla": "তার একটি গাড়ি দুর্ঘটনা হয়েছিল।",
+    "audio_link": "placeholder_link_accident.mp3"
+  },
+  {
+    "word": "accommodation",
+    "part_of_speech": "n.",
+    "ipa": "əˌkɒməˈdeɪʃən",
+    "meaning_bangla": "আবাসন, থাকার ব্যবস্থা",
+    "example_english": "We found cheap accommodation near the beach.",
+    "example_bangla": "আমরা সমুদ্র সৈকতের কাছে সস্তা আবাসন খুঁজে পেয়েছি।",
+    "audio_link": "placeholder_link_accommodation.mp3"
+  },
+  {
+    "word": "accompany",
+    "part_of_speech": "v.",
+    "ipa": "əˈkʌmpəni",
+    "meaning_bangla": "সঙ্গে যাওয়া, সহগমন করা",
+    "example_english": "She will accompany me to the station.",
+    "example_bangla": "তিনি আমার সাথে স্টেশনে যাবেন।",
+    "audio_link": "placeholder_link_accompany.mp3"
+  },
+  {
+    "word": "account",
+    "part_of_speech": "n., v.",
+    "ipa": "əˈkaʊnt",
+    "meaning_bangla": "হিসাব, বিবরণ; গণ্য করা",
+    "example_english": "I opened a new bank account.",
+    "example_bangla": "আমি একটি নতুন ব্যাংক হিসাব খুলেছি।",
+    "audio_link": "placeholder_link_account.mp3"
+  },
+  {
+    "word": "accurate",
+    "part_of_speech": "adj.",
+    "ipa": "ˈækjərət",
+    "meaning_bangla": "সঠিক, নির্ভুল",
+    "example_english": "This information is very accurate.",
+    "example_bangla": "এই তথ্যটি খুব সঠিক।",
+    "audio_link": "placeholder_link_accurate.mp3"
+  },
+  {
+    "word": "accuse",
+    "part_of_speech": "v.",
+    "ipa": "əˈkjuːz",
+    "meaning_bangla": "অভিযুক্ত করা",
+    "example_english": "They accused him of lying.",
+    "example_bangla": "তারা তাকে মিথ্যা বলার জন্য অভিযুক্ত করেছিল।",
+    "audio_link": "placeholder_link_accuse.mp3"
+  },
+  {
+    "word": "achieve",
+    "part_of_speech": "v.",
+    "ipa": "əˈtʃiːv",
+    "meaning_bangla": "অর্জন করা, সফল হওয়া",
+    "example_english": "She wants to achieve her goals.",
+    "example_bangla": "সে তার লক্ষ্য অর্জন করতে চায়।",
+    "audio_link": "placeholder_link_achieve.mp3"
+  },
+  {
+    "word": "achievement",
+    "part_of_speech": "n.",
+    "ipa": "əˈtʃiːvmənt",
+    "meaning_bangla": "কৃতিত্ব, সফলতা",
+    "example_english": "Winning the award was a great achievement.",
+    "example_bangla": "পুরস্কার জেতা একটি দুর্দান্ত কৃতিত্ব ছিল।",
+    "audio_link": "placeholder_link_achievement.mp3"
+  },
+  {
+    "word": "acid",
+    "part_of_speech": "n.",
+    "ipa": "ˈæsɪd",
+    "meaning_bangla": "অম্ল, অ্যাসিড",
+    "example_english": "Lemon juice is very acid.",
+    "example_bangla": "লেবুর রস খুব অম্লীয়।",
+    "audio_link": "placeholder_link_acid.mp3"
+  },
+  {
+    "word": "acknowledge",
+    "part_of_speech": "v.",
+    "ipa": "əkˈnɒlɪdʒ",
+    "meaning_bangla": "স্বীকৃতি দেওয়া, মেনে নেওয়া",
+    "example_english": "He acknowledged his mistake.",
+    "example_bangla": "তিনি তার ভুল স্বীকার করলেন।",
+    "audio_link": "placeholder_link_acknowledge.mp3"
+  },
+  {
+    "word": "acquire",
+    "part_of_speech": "v.",
+    "ipa": "əˈkwaɪər",
+    "meaning_bangla": "অর্জন করা, লাভ করা",
+    "example_english": "She acquired a new skill.",
+    "example_bangla": "তিনি একটি নতুন দক্ষতা অর্জন করলেন।",
+    "audio_link": "placeholder_link_acquire.mp3"
+  },
+  {
+    "word": "across",
+    "part_of_speech": "adv., prep.",
+    "ipa": "əˈkrɒs",
+    "meaning_bangla": "পার হয়ে, এপার থেকে ওপার",
+    "example_english": "He walked across the road.",
+    "example_bangla": "সে রাস্তা পার হয়ে হেঁটে গেল।",
+    "audio_link": "placeholder_link_across.mp3"
+  },
+  {
+    "word": "act",
+    "part_of_speech": "n., v.",
+    "ipa": "ækt",
+    "meaning_bangla": "কাজ, আইন; অভিনয় করা",
+    "example_english": "The play had three acts.",
+    "example_bangla": "নাটকটির তিনটি অঙ্ক ছিল।",
+    "audio_link": "placeholder_link_act.mp3"
+  },
+  {
+    "word": "action",
+    "part_of_speech": "n.",
+    "ipa": "ˈækʃ(ə)n",
+    "meaning_bangla": "কর্ম, কাজ, পদক্ষেপ",
+    "example_english": "We need to take immediate action.",
+    "example_bangla": "আমাদের দ্রুত পদক্ষেপ নিতে হবে।",
+    "audio_link": "placeholder_link_action.mp3"
+  },
+  {
+    "word": "active",
+    "part_of_speech": "adj.",
+    "ipa": "ˈæktɪv",
+    "meaning_bangla": "সক্রিয়, কর্মঠ",
+    "example_english": "He is very active in politics.",
+    "example_bangla": "তিনি রাজনীতিতে খুব সক্রিয়।",
+    "audio_link": "placeholder_link_active.mp3"
+  },
+  {
+    "word": "activity",
+    "part_of_speech": "n.",
+    "ipa": "ækˈtɪvɪti",
+    "meaning_bangla": "কার্যকলাপ, কর্মতৎপরতা",
+    "example_english": "What activities do you enjoy?",
+    "example_bangla": "আপনি কোন ধরণের কার্যকলাপ উপভোগ করেন?",
+    "audio_link": "placeholder_link_activity.mp3"
+  },
+  {
+    "word": "actor",
+    "part_of_speech": "n.",
+    "ipa": "ˈæktər",
+    "meaning_bangla": "অভিনেতা",
+    "example_english": "He is a famous film actor.",
+    "example_bangla": "তিনি একজন বিখ্যাত চলচ্চিত্র অভিনেতা।",
+    "audio_link": "placeholder_link_actor.mp3"
+  },
+  {
+    "word": "actual",
+    "part_of_speech": "adj.",
+    "ipa": "ˈæktʃuəl",
+    "meaning_bangla": "প্রকৃত, আসল",
+    "example_english": "What was the actual cost?",
+    "example_bangla": "প্রকৃত খরচ কত ছিল?",
+    "audio_link": "placeholder_link_actual.mp3"
+  },
+  {
+    "word": "actually",
+    "part_of_speech": "adv.",
+    "ipa": "ˈæktʃuəli",
+    "meaning_bangla": "আসলে, সত্যি বলতে",
+    "example_english": "I thought she was joking, but she was actually serious.",
+    "example_bangla": "আমি ভেবেছিলাম সে মজা করছে, কিন্তু আসলে সে সিরিয়াস ছিল।",
+    "audio_link": "placeholder_link_actually.mp3"
+  },
+  {
+    "word": "ad",
+    "part_of_speech": "n. (informal abbr. of advertisement)",
+    "ipa": "æd",
+    "meaning_bangla": "বিজ্ঞাপন",
+    "example_english": "Did you see the new car ad?",
+    "example_bangla": "তুমি কি নতুন গাড়ির বিজ্ঞাপনটি দেখেছিলে?",
+    "audio_link": "placeholder_link_ad.mp3"
+  },
+  {
+    "word": "adapt",
+    "part_of_speech": "v.",
+    "ipa": "əˈdæpt",
+    "meaning_bangla": "উপযোগী করা, মানিয়ে নেওয়া",
+    "example_english": "It took him a while to adapt to the new environment.",
+    "example_bangla": "নতুন পরিবেশে মানিয়ে নিতে তার কিছুটা সময় লেগেছিল।",
+    "audio_link": "placeholder_link_adapt.mp3"
+  },
+  {
+    "word": "add",
+    "part_of_speech": "v.",
+    "ipa": "æd",
+    "meaning_bangla": "যোগ করা, বাড়ানো",
+    "example_english": "Please add my name to the list.",
+    "example_bangla": "অনুগ্রহ করে তালিকায় আমার নামটি যোগ করুন।",
+    "audio_link": "placeholder_link_add.mp3"
+  },
+  {
+    "word": "addition",
+    "part_of_speech": "n.",
+    "ipa": "əˈdɪʃən",
+    "meaning_bangla": "সংযোজন, যোগ",
+    "example_english": "In addition to his salary, he gets a bonus.",
+    "example_bangla": "তার বেতনের পাশাপাশি সে বোনাস পায়।",
+    "audio_link": "placeholder_link_addition.mp3"
+  },
+  {
+    "word": "additional",
+    "part_of_speech": "adj.",
+    "ipa": "əˈdɪʃənəl",
+    "meaning_bangla": "অতিরিক্ত",
+    "example_english": "We need additional funding.",
+    "example_bangla": "আমাদের অতিরিক্ত তহবিলের প্রয়োজন।",
+    "audio_link": "placeholder_link_additional.mp3"
+  },
+  {
+    "word": "address",
+    "part_of_speech": "n., v.",
+    "ipa": "əˈdres, ˈædres",
+    "meaning_bangla": "ঠিকানা; ভাষণ দেওয়া, সম্বোধন করা",
+    "example_english": "What is your home address?",
+    "example_bangla": "আপনার বাড়ির ঠিকানা কি?",
+    "audio_link": "placeholder_link_address.mp3"
+  },
+  {
+    "word": "adequate",
+    "part_of_speech": "adj.",
+    "ipa": "ˈædɪkwət",
+    "meaning_bangla": "পর্যাপ্ত",
+    "example_english": "Is the food supply adequate?",
+    "example_bangla": "খাবারের সরবরাহ কি পর্যাপ্ত?",
+    "audio_link": "placeholder_link_adequate.mp3"
+  },
+  {
+    "word": "adjust",
+    "part_of_speech": "v.",
+    "ipa": "əˈdʒʌst",
+    "meaning_bangla": "সমন্বয় করা, মানিয়ে নেওয়া",
+    "example_english": "It takes time to adjust to a new job.",
+    "example_bangla": "একটি নতুন কাজের সাথে মানিয়ে নিতে সময় লাগে।",
+    "audio_link": "placeholder_link_adjust.mp3"
+  },
+  {
+    "word": "administration",
+    "part_of_speech": "n.",
+    "ipa": "ədˌmɪnɪˈstreɪʃən",
+    "meaning_bangla": "প্রশাসন, পরিচালনা",
+    "example_english": "The new administration is making changes.",
+    "example_bangla": "নতুন প্রশাসন পরিবর্তন আনছে।",
+    "audio_link": "placeholder_link_administration.mp3"
+  },
+  {
+    "word": "admire",
+    "part_of_speech": "v.",
+    "ipa": "ədˈmaɪər",
+    "meaning_bangla": "প্রশংসা করা, মুগ্ধ হওয়া",
+    "example_english": "I admire her dedication to the job.",
+    "example_bangla": "আমি কাজের প্রতি তার সমর্পণের প্রশংসা করি।",
+    "audio_link": "placeholder_link_admire.mp3"
+  },
+  {
+    "word": "admit",
+    "part_of_speech": "v.",
+    "ipa": "ədˈmɪt",
+    "meaning_bangla": "স্বীকার করা, ভর্তি করা",
+    "example_english": "He had to admit he was wrong.",
+    "example_bangla": "তাকে স্বীকার করতে হলো যে সে ভুল ছিল।",
+    "audio_link": "placeholder_link_admit.mp3"
+  },
+  {
+    "word": "adopt",
+    "part_of_speech": "v.",
+    "ipa": "əˈdɒpt",
+    "meaning_bangla": "দত্তক নেওয়া, গ্রহণ করা",
+    "example_english": "They decided to adopt a child.",
+    "example_bangla": "তারা একটি শিশু দত্তক নিতে সিদ্ধান্ত নিয়েছিল।",
+    "audio_link": "placeholder_link_adopt.mp3"
+  },
+  {
+    "word": "adult",
+    "part_of_speech": "n., adj.",
+    "ipa": "ˈædʌlt, ˈædəlt",
+    "meaning_bangla": "প্রাপ্তবয়স্ক, সাবালক",
+    "example_english": "The movie is only suitable for adults.",
+    "example_bangla": "সিনেমাটি কেবল প্রাপ্তবয়স্কদের জন্য উপযুক্ত।",
+    "audio_link": "placeholder_link_adult.mp3"
+  },
+  {
+    "word": "advance",
+    "part_of_speech": "n., v.",
+    "ipa": "ədˈvɑːns",
+    "meaning_bangla": "অগ্রগতি, অগ্রসর হওয়া",
+    "example_english": "The team made great advances in technology.",
+    "example_bangla": "দলটি প্রযুক্তিতে দুর্দান্ত অগ্রগতি করেছে।",
+    "audio_link": "placeholder_link_advance.mp3"
+  },
+  {
+    "word": "advantage",
+    "part_of_speech": "n.",
+    "ipa": "ədˈvɑːntɪdʒ",
+    "meaning_bangla": "সুবিধা, ফায়দা",
+    "example_english": "His experience gave him an advantage.",
+    "example_bangla": "তার অভিজ্ঞতা তাকে একটি সুবিধা দিয়েছিল।",
+    "audio_link": "placeholder_link_advantage.mp3"
+  },
+  {
+    "word": "adventure",
+    "part_of_speech": "n.",
+    "ipa": "ədˈventʃər",
+    "meaning_bangla": "দুঃসাহসিক কাজ, রোমাঞ্চকর অভিজ্ঞতা",
+    "example_english": "Traveling alone can be a real adventure.",
+    "example_bangla": "একা ভ্রমণ করা একটি সত্যিকারের দুঃসাহসিক কাজ হতে পারে।",
+    "audio_link": "placeholder_link_adventure.mp3"
+  },
+  {
+    "word": "advertise",
+    "part_of_speech": "v.",
+    "ipa": "ˈædvərtaɪz",
+    "meaning_bangla": "বিজ্ঞাপন দেওয়া",
+    "example_english": "They advertise their products on TV.",
+    "example_bangla": "তারা টিভিতে তাদের পণ্যের বিজ্ঞাপন দেয়।",
+    "audio_link": "placeholder_link_advertise.mp3"
+  },
+  {
+    "word": "advice",
+    "part_of_speech": "n.",
+    "ipa": "ədˈvaɪs",
+    "meaning_bangla": "পরামর্শ, উপদেশ",
+    "example_english": "Can you give me some advice?",
+    "example_bangla": "আপনি কি আমাকে কিছু পরামর্শ দিতে পারেন?",
+    "audio_link": "placeholder_link_advice.mp3"
+  },
+  {
+    "word": "advise",
+    "part_of_speech": "v.",
+    "ipa": "ədˈvaɪz",
+    "meaning_bangla": "উপদেশ দেওয়া, পরামর্শ দেওয়া",
+    "example_english": "I advise you to study harder.",
+    "example_bangla": "আমি আপনাকে আরও কঠোর অধ্যয়ন করার পরামর্শ দিচ্ছি।",
+    "audio_link": "placeholder_link_advise.mp3"
+  },
+  {
+    "word": "affair",
+    "part_of_speech": "n.",
+    "ipa": "əˈfeər",
+    "meaning_bangla": "বিষয়, ঘটনা",
+    "example_english": "The meeting was a serious affair.",
+    "example_bangla": "সভাটি একটি গুরুতর বিষয় ছিল।",
+    "audio_link": "placeholder_link_affair.mp3"
+  },
+  {
+    "word": "affect",
+    "part_of_speech": "v.",
+    "ipa": "əˈfekt",
+    "meaning_bangla": "প্রভাবিত করা",
+    "example_english": "The weather didn't affect our plans.",
+    "example_bangla": "আবহাওয়া আমাদের পরিকল্পনাকে প্রভাবিত করেনি।",
+    "audio_link": "placeholder_link_affect.mp3"
+  },
+  {
+    "word": "afford",
+    "part_of_speech": "v.",
+    "ipa": "əˈfɔːrd",
+    "meaning_bangla": "সামর্থ্য থাকা, যোগান দেওয়া",
+    "example_english": "We can't afford a new car.",
+    "example_bangla": "আমরা একটি নতুন গাড়ি কেনার সামর্থ্য রাখি না।",
+    "audio_link": "placeholder_link_afford.mp3"
+  },
+  {
+    "word": "afraid",
+    "part_of_speech": "adj.",
+    "ipa": "əˈfreɪd",
+    "meaning_bangla": "ভীত, শঙ্কিত",
+    "example_english": "Are you afraid of spiders?",
+    "example_bangla": "আপনি কি মাকড়সা দেখে ভয় পান?",
+    "audio_link": "placeholder_link_afraid.mp3"
+  },
+  {
+    "word": "after",
+    "part_of_speech": "prep., conj., adv.",
+    "ipa": "ˈɑːftər",
+    "meaning_bangla": "পরে",
+    "example_english": "I will call you after lunch.",
+    "example_bangla": "আমি দুপুরের খাবারের পরে আপনাকে ফোন করব।",
+    "audio_link": "placeholder_link_after.mp3"
+  },
+  {
+    "word": "afternoon",
+    "part_of_speech": "n.",
+    "ipa": "ˌɑːftərˈnuːn",
+    "meaning_bangla": "বিকাল",
+    "example_english": "Let's meet tomorrow afternoon.",
+    "example_bangla": "চলুন কাল বিকেলে দেখা করি।",
+    "audio_link": "placeholder_link_afternoon.mp3"
+  },
+  {
+    "word": "afterwards (BrE), afterward (NAmE)",
+    "part_of_speech": "adv.",
+    "ipa": "ˈɑːftərwərdz, ˈɑːftərwərd",
+    "meaning_bangla": "পরে, পরবর্তীতে",
+    "example_english": "We had dinner, and afterwards, we watched a movie.",
+    "example_bangla": "আমরা রাতের খাবার খেলাম, এবং পরবর্তীতে, আমরা একটি সিনেমা দেখলাম।",
+    "audio_link": "placeholder_link_afterwards.mp3"
+  },
+  {
+    "word": "again",
+    "part_of_speech": "adv.",
+    "ipa": "əˈɡen, əˈɡeɪn",
+    "meaning_bangla": "আবার",
+    "example_english": "Say that again, please.",
+    "example_bangla": "দয়া করে আবার বলুন।",
+    "audio_link": "placeholder_link_again.mp3"
+  },
+  {
+    "word": "against",
+    "part_of_speech": "prep.",
+    "ipa": "əˈɡenst",
+    "meaning_bangla": "বিরুদ্ধে, বিপরীতে",
+    "example_english": "We played against the school team.",
+    "example_bangla": "আমরা স্কুলের দলের বিরুদ্ধে খেললাম।",
+    "audio_link": "placeholder_link_against.mp3"
+  },
+  {
+    "word": "age",
+    "part_of_speech": "n., v.",
+    "ipa": "eɪdʒ",
+    "meaning_bangla": "বয়স, কাল; পুরোনো হওয়া",
+    "example_english": "What is your age?",
+    "example_bangla": "আপনার বয়স কত?",
+    "audio_link": "placeholder_link_age.mp3"
+  },
+  {
+    "word": "agency",
+    "part_of_speech": "n.",
+    "ipa": "ˈeɪdʒənsi",
+    "meaning_bangla": "সংস্থা, এজেন্সি",
+    "example_english": "She works for a travel agency.",
+    "example_bangla": "তিনি একটি ভ্রমণ সংস্থায় কাজ করেন।",
+    "audio_link": "placeholder_link_agency.mp3"
+  },
+  {
+    "word": "agent",
+    "part_of_speech": "n.",
+    "ipa": "ˈeɪdʒənt",
+    "meaning_bangla": "প্রতিনিধি, কর্তা",
+    "example_english": "Contact your sales agent.",
+    "example_bangla": "আপনার বিক্রয় প্রতিনিধির সাথে যোগাযোগ করুন।",
+    "audio_link": "placeholder_link_agent.mp3"
+  },
+  {
+    "word": "aggressive",
+    "part_of_speech": "adj.",
+    "ipa": "əˈɡresɪv",
+    "meaning_bangla": "আক্রমণাত্মক, তেজি",
+    "example_english": "He has an aggressive personality.",
+    "example_bangla": "তার একটি আক্রমণাত্মক ব্যক্তিত্ব আছে।",
+    "audio_link": "placeholder_link_aggressive.mp3"
+  },
+  {
+    "word": "ago",
+    "part_of_speech": "adv.",
+    "ipa": "əˈɡoʊ",
+    "meaning_bangla": "আগে (অতীতের সময় নির্দেশ করে)",
+    "example_english": "The movie finished two hours ago.",
+    "example_bangla": "সিনেমাটি দুই ঘণ্টা আগে শেষ হয়েছে।",
+    "audio_link": "placeholder_link_ago.mp3"
+  },
+  {
+    "word": "agree",
+    "part_of_speech": "v.",
+    "ipa": "əˈɡriː",
+    "meaning_bangla": "একমত হওয়া, সম্মত হওয়া",
+    "example_english": "I agree with your opinion.",
+    "example_bangla": "আমি আপনার মতামতের সাথে একমত।",
+    "audio_link": "placeholder_link_agree.mp3"
+  },
+  {
+    "word": "agreement",
+    "part_of_speech": "n.",
+    "ipa": "əˈɡriːmənt",
+    "meaning_bangla": "চুক্তি, সম্মতি",
+    "example_english": "They signed the agreement.",
+    "example_bangla": "তারা চুক্তিটি স্বাক্ষর করেছে।",
+    "audio_link": "placeholder_link_agreement.mp3"
+  },
+  {
+    "word": "ah",
+    "part_of_speech": "exclam.",
+    "ipa": "ɑː",
+    "meaning_bangla": "আহ (বিস্ময়, স্বস্তি বা উপলব্ধি বোঝাতে)",
+    "example_english": "Ah, now I understand.",
+    "example_bangla": "আহ, এখন আমি বুঝতে পারলাম।",
+    "audio_link": "placeholder_link_ah.mp3"
+  },
+  {
+    "word": "ahead",
+    "part_of_speech": "adv.",
+    "ipa": "əˈhed",
+    "meaning_bangla": "সামনে, অগ্রে",
+    "example_english": "Go straight ahead.",
+    "example_bangla": "সোজা সামনে এগিয়ে যান।",
+    "audio_link": "placeholder_link_ahead.mp3"
+  },
+  {
+    "word": "aid",
+    "part_of_speech": "n., v.",
+    "ipa": "eɪd",
+    "meaning_bangla": "সাহায্য, সহায়তা করা",
+    "example_english": "They sent foreign aid to the affected area.",
+    "example_bangla": "তারা ক্ষতিগ্রস্ত এলাকায় বৈদেশিক সাহায্য পাঠিয়েছে।",
+    "audio_link": "placeholder_link_aid.mp3"
+  },
+  {
+    "word": "aim",
+    "part_of_speech": "v., n.",
+    "ipa": "eɪm",
+    "meaning_bangla": "লক্ষ্য, লক্ষ্যস্থির করা",
+    "example_english": "We aim to finish by Friday.",
+    "example_bangla": "আমরা শুক্রবারের মধ্যে শেষ করার লক্ষ্য রাখি।",
+    "audio_link": "placeholder_link_aim.mp3"
+  },
+  {
+    "word": "air",
+    "part_of_speech": "n.",
+    "ipa": "eər",
+    "meaning_bangla": "বাতাস, বায়ু",
+    "example_english": "The air quality is poor today.",
+    "example_bangla": "আজ বাতাসের মান খারাপ।",
+    "audio_link": "placeholder_link_air.mp3"
+  },
+  {
+    "word": "aircraft",
+    "part_of_speech": "n.",
+    "ipa": "ˈeərkræft",
+    "meaning_bangla": "বিমান, উড়োজাহাজ",
+    "example_english": "The aircraft landed safely.",
+    "example_bangla": "বিমানটি নিরাপদে অবতরণ করেছে।",
+    "audio_link": "placeholder_link_aircraft.mp3"
+  },
+  {
+    "word": "airline",
+    "part_of_speech": "n.",
+    "ipa": "ˈeərlaɪn",
+    "meaning_bangla": "বিমান সংস্থা",
+    "example_english": "Which airline are you flying?",
+    "example_bangla": "আপনি কোন বিমান সংস্থায় উড়ছেন?",
+    "audio_link": "placeholder_link_airline.mp3"
+  },
+  {
+    "word": "airport",
+    "part_of_speech": "n.",
+    "ipa": "ˈeərpɔːrt",
+    "meaning_bangla": "বিমানবন্দর",
+    "example_english": "I will meet you at the airport.",
+    "example_bangla": "আমি আপনার সাথে বিমানবন্দরে দেখা করব।",
+    "audio_link": "placeholder_link_airport.mp3"
+  },
+  {
+    "word": "alarm",
+    "part_of_speech": "n., v.",
+    "ipa": "əˈlɑːrm",
+    "meaning_bangla": "বিপদ সংকেত, ভয়",
+    "example_english": "The fire alarm went off.",
+    "example_bangla": "দমকলের বিপদ সংকেত বেজে উঠল।",
+    "audio_link": "placeholder_link_alarm.mp3"
+  },
+  {
+    "word": "album",
+    "part_of_speech": "n.",
+    "ipa": "ˈælbʌm",
+    "meaning_bangla": "অ্যালবাম (ছবি বা গান)",
+    "example_english": "She released a new music album.",
+    "example_bangla": "তিনি একটি নতুন মিউজিক অ্যালবাম প্রকাশ করেছেন।",
+    "audio_link": "placeholder_link_album.mp3"
+  },
+  {
+    "word": "alcohol",
+    "part_of_speech": "n.",
+    "ipa": "ˈælkəhɒl",
+    "meaning_bangla": "অ্যালকোহল, মদ",
+    "example_english": "Drinking too much alcohol is harmful.",
+    "example_bangla": "খুব বেশি মদ পান করা ক্ষতিকর।",
+    "audio_link": "placeholder_link_alcohol.mp3"
+  },
+  {
+    "word": "alcoholic",
+    "part_of_speech": "adj.",
+    "ipa": "ˌælkəˈhɒlɪk",
+    "meaning_bangla": "মদ্যাশক্ত, অ্যালকোহলযুক্ত",
+    "example_english": "This drink is non-alcoholic.",
+    "example_bangla": "এই পানীয়টি অ্যালকোহলযুক্ত নয়।",
+    "audio_link": "placeholder_link_alcoholic.mp3"
+  }
+]

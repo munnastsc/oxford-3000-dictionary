@@ -1,0 +1,163 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #004c99; 
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.search-box {
+    display: flex;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+#searchInput {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+#searchButton {
+    padding: 12px 20px;
+    background-color: #004c99;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#searchButton:hover {
+    background-color: #003366;
+}
+
+#results {
+    min-height: 100px;
+    padding: 10px;
+}
+
+.word-entry {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.word-entry:last-child {
+    border-bottom: none;
+}
+
+.word-title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.word-title h2 {
+    color: #004c99;
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.part-of-speech {
+    color: #999;
+    font-style: italic;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+.ipa {
+    font-family: 'Times New Roman', serif;
+    color: #d63300; 
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.bangla-meaning {
+    font-size: 18px;
+    font-weight: 500;
+    color: #28a745; 
+    margin: 10px 0;
+}
+
+.example {
+    margin-top: 10px;
+    padding-left: 15px;
+    border-left: 3px solid #f0ad4e;
+}
+
+.example p {
+    margin: 5px 0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.example-en {
+    color: #555;
+}
+
+.example-bn {
+    color: #333;
+    font-style: italic;
+}
+
+.audio-button {
+    background: #004c99;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background-color 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.audio-button:hover {
+    background-color: #003366;
+}
+
+.credit {
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px solid #ccc;
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+}
+
+.initial-message {
+    text-align: center;
+    color: #777;
+    margin-top: 30px;
+}
